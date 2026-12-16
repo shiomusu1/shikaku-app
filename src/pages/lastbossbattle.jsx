@@ -54,6 +54,9 @@ function Battle() {
   // 獲得したアイテムの数
   const [itemTotal, setItemTotal] = useState(0);
 
+  // アイテム説明の表示・非表示
+const [showItemInfo, setShowItemInfo] = useState(false);
+
   // アイテムで消す選択肢の番号
   const [hiddenChoices, setHiddenChoices] = useState([]);
 
